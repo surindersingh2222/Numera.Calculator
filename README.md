@@ -13,7 +13,7 @@ Numera Calculator (com.Numera.calculator) is a lightweight, open-source calculat
 
 📱 Installation
 
-• Google Play Store: [Add your Play Store link once published]
+• Google Play Store: 
 • GitHub Releases: Download the latest .apk from the Releases section.
 
 🛠️ Build from Source
@@ -27,7 +27,7 @@ Use code with caution.
 
 🔒 Privacy Policy
 
-Numera Calculator does not collect, store, or share any personal data. Read the full Privacy Policy.
+Numera Calculator does not collect, store, or share any personal data.
 
 📄 License
 
