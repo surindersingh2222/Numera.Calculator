@@ -3,11 +3,11 @@ Privacy Policy
 Effective Date: December 14, 2026
 App Name: Numera Calculator
 Package Name: com.Numera.calculator
-Developer: [Surinder Singh Shah]
+Developer: Surinder Singh Shah
 
 1. Overview
 
-[Surinder Singh Shah] ("we," "our," or "us") developed Numera Calculator (com.Numera.calculator) as an open-source utility application. We are committed to complete transparency and user privacy. This Privacy Policy explains how the app handles your information in compliance with Google Play's User Data policies.
+Surinder Singh Shah ("we," "our," or "us") developed Numera Calculator (com.Numera.calculator) as an open-source utility application. We are committed to complete transparency and user privacy. This Privacy Policy explains how the app handles your information in compliance with Google Play's User Data policies.
 
 2. Information Collection and Use
 
@@ -23,7 +23,7 @@ Numera Calculator does not include Google AdMob, third-party advertising network
 4. Open-Source Transparency
 
 As an open-source project, the source code for Numera Calculator is publicly available for inspection. Users and security researchers can verify that the application contains no hidden data-collection mechanisms.
-• Source Code Repository: [Link to your GitHub Repository, or remove this line if not public yet]
+• Source Code Repository: https://github.com
 
 5. Data Retention and Deletion
 
@@ -40,5 +40,5 @@ If we update this Privacy Policy in the future, the revised version will be post
 8. Contact Us
 
 If you have any questions regarding this Privacy Policy or Numera Calculator, please contact:
-• Developer: [Surinder Singh Shah]
-• Email: [surindersinghshah020@gmail.com]
+• Developer: Surinder Singh Shah
+• Email: surindersinghshah020@gmail.com
